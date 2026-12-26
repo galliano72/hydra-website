@@ -151,3 +151,19 @@ Le voci seguenti integrano lo storico del 17 novembre senza sostituirlo. Nota di
 
 
 | 18/11/2026 | Nomi interni nella misura storica dell'insieme 7 | La descrizione delle due configurazioni riportava un nome interno di implementazione | Sostituito in tutte le sette lingue con la dicitura neutra «due configurazioni di ricerca confrontate» | La pagina pubblica non espone nomi interni; il dato storico e il suo perimetro restano invariati. |
+
+## Aggiornamento — 26 dicembre 2026
+
+| Data | Cosa | Prima | Ora | Perché |
+|---|---|---|---|---|
+| 26/12/2026 | SCAE-1, percorso B | in esecuzione | **arrestato il 24/12; esperimento chiuso** | Regola sulle regressioni: 3 domande peggiorate, massimo 2. |
+| 26/12/2026 | Esiti dei primi 20 casi Legal | 13 / 7 / 0 | **12 / 8 / 0** | Un caso riclassificato il 24/12 dopo un rilievo esterno; il risultato del programma non è cambiato. |
+| 26/12/2026 | Prova di ricostruzione delle norme | 20 casi, 920 controlli | **30 casi, 1.046 controlli** | Parte 1 v3 del 25/12. |
+| 26/12/2026 | Collegamenti alla release di Legal | presenti in quattro pagine | **tolti** | Il repository è riservato: i visitatori non possono aprirlo. |
+| 26/12/2026 | p = 0,0059 e p = 0,25 (nucleare, ottobre) | senza indicazione | **a una coda** | A due code il primo sarebbe 0,0117. La conclusione non cambia. |
+| 26/12/2026 | Misure della fase 2 sull'indice v3_2 | «non ancora avviate» | **eseguite il 14/12, criterio non raggiunto** | Il dato mancava dal sito. |
+| 26/12/2026 | Parametri F, K, C (pagina Risultati) | «non ancora scelti né congelati» | **congelati dal 3/12; prova cieca del 4/12 eseguita** | La pagina si contraddiceva. |
+| 26/12/2026 | Domande trappola di E0-prova (pagina Risultati) | «0/12 errori» | **0 su 12 gestite correttamente** | La frase presentava come positivo un risultato negativo. |
+| 26/12/2026 | Nuovo lettore a frasi citate | «non ancora implementato» | **scritto, 35 prove superate; non collegato alla ricerca né misurato su domande reali** | Dato aggiornato in Legal, Metodo, Ricerca e Risultati. |
+| 26/12/2026 | OCR degli accordi CCNL storici (pagina Ricerca) | in corso | **concluso, 123.784 pagine** | Allineato alle altre pagine. |
+| 26/12/2026 | Classificazione per materia | secondo modello in elaborazione | **conclusa il 18/12, concordanza 54,7%** | Dato aggiornato. |
