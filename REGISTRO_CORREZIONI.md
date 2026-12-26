@@ -166,4 +166,7 @@ Le voci seguenti integrano lo storico del 17 novembre senza sostituirlo. Nota di
 | 26/12/2026 | Domande trappola di E0-prova (pagina Risultati) | «0/12 errori» | **0 su 12 gestite correttamente** | La frase presentava come positivo un risultato negativo. |
 | 26/12/2026 | Nuovo lettore a frasi citate | «non ancora implementato» | **scritto, 35 prove superate; non collegato alla ricerca né misurato su domande reali** | Dato aggiornato in Legal, Metodo, Ricerca e Risultati. |
 | 26/12/2026 | OCR degli accordi CCNL storici (pagina Ricerca) | in corso | **concluso, 123.784 pagine** | Allineato alle altre pagine. |
+| 26/12/2026 | OCR degli accordi CCNL storici (pagina Legal) | «ancora da leggere», «in corso» | **concluso: 121.257 pagine con testo, 2.525 senza testo, 2 errori** | La pagina si contraddiceva. |
+| 26/12/2026 | Base normativa (pagina Progetto) | 229.468 versioni, verifica integrale da eseguire, collegamenti da realizzare | **448.950 versioni confrontate con gli originali; collegamenti realizzati e provati su 30 casi** | Testo fermo alla fine di novembre. |
+| 26/12/2026 | Date delle pagine Ricerca e Metodo | 12/12 e 11/12 | **26/12** | Allineate al contenuto. |
 | 26/12/2026 | Classificazione per materia | secondo modello in elaborazione | **conclusa il 18/12, concordanza 54,7%** | Dato aggiornato. |
